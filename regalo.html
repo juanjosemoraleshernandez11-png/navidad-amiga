@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Regalo 🎁</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="snow-canvas"></canvas>
+
+    <main class="container center-screen">
+        <section class="card glass fade-in visible text-center" style="width: 100%;">
+            <span class="subtitle">Paso Final</span>
+            <h1 class="section-title big-title">¡Llegó el momento!</h1>
+            <p class="gift-instruction">Toca la caja de regalo para descubrir qué te tocó en el intercambio...</p>
+            
+            <div class="gift-box-container" id="gift-box">
+                <div class="gift-lid">
+                    <div class="ribbon-bow"></div>
+                </div>
+                <div class="gift-body">
+                    <div class="ribbon-vertical"></div>
+                </div>
+            </div>
+
+            <div class="gift-reveal hidden" id="gift-reveal">
+                <div class="reveal-badge">✨ ¡Feliz Navidad! ✨</div>
+                
+                <h3>No se si te valla a gustar... pero bueno</h3>
+                <p>Lo hice con mis manitas jajaj asi que no te quejes y ahora si abre tu regalo jajja</p>
+            </div>
+
+            <div class="nav-footer" style="margin-top: 2.5rem;">
+                <a href="carta.html" class="btn-outline">← Leer carta otra vez</a>
+                <a href="index.html" class="btn-outline">Volver al inicio 🎄</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
